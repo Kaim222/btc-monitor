@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-29T08:23:17.151875+00:00",
+  "updated": "2026-11-29T12:25:09.080946+00:00",
   "btc": 59315.85,
   "as_of": "2026-11-28",
   "flags": [
     {
       "id": "above50",
       "label": "BTC 30%+ over 50-day avg",
-      "value": "-19.5%",
+      "value": "-19.6%",
       "threshold": "30%",
       "on": false,
       "source": "Coinbase"
@@ -22,7 +22,7 @@
     {
       "id": "above20",
       "label": "BTC 20%+ over 20-day avg",
-      "value": "-7.6%",
+      "value": "-7.9%",
       "threshold": "20%",
       "on": false,
       "source": "Coinbase"
@@ -38,7 +38,7 @@
     {
       "id": "funding",
       "label": "Funding 15%+/yr, OI beating BTC",
-      "value": "3.7%, OI +0.3%",
+      "value": "3.7%, OI +0.5%",
       "threshold": "15%, OI > BTC",
       "on": false,
       "source": "OKX / Coinbase"
