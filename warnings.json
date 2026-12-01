@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-01T16:28:23.511159+00:00",
+  "updated": "2026-12-01T20:27:12.748983+00:00",
   "btc": 59539.5,
   "as_of": "2026-11-30",
   "flags": [
     {
       "id": "above50",
       "label": "BTC 30%+ over 50-day avg",
-      "value": "-18.3%",
+      "value": "-18.2%",
       "threshold": "30%",
       "on": false,
       "source": "Coinbase"
@@ -22,7 +22,7 @@
     {
       "id": "above20",
       "label": "BTC 20%+ over 20-day avg",
-      "value": "-5.3%",
+      "value": "-5.0%",
       "threshold": "20%",
       "on": false,
       "source": "Coinbase"
