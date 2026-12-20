@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T04:20:53.579793+00:00",
+  "updated": "2026-12-20T08:21:14.369141+00:00",
   "btc": 47045.29,
   "as_of": "2026-12-19",
   "flags": [
@@ -38,7 +38,7 @@
     {
       "id": "funding",
       "label": "Funding 15%+/yr, OI beating BTC",
-      "value": "2.9%, OI -6.5%",
+      "value": "2.9%, OI -5.8%",
       "threshold": "15%, OI > BTC",
       "on": false,
       "source": "OKX / Coinbase"
