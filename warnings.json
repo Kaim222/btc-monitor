@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-31T20:20:17.995927+00:00",
-  "btc": 49949.03,
-  "as_of": "2026-12-30",
+  "updated": "2027-01-01T00:40:21.571558+00:00",
+  "btc": 49315.76,
+  "as_of": "2026-12-31",
   "flags": [
     {
       "id": "above50",
       "label": "BTC 30%+ over 50-day avg",
-      "value": "-7.5%",
+      "value": "-7.9%",
       "threshold": "30%",
       "on": false,
       "source": "Coinbase"
@@ -14,7 +14,7 @@
     {
       "id": "gain30",
       "label": "BTC up 50%+ in 30 days",
-      "value": "-16.1%",
+      "value": "-17.3%",
       "threshold": "50%",
       "on": false,
       "source": "Coinbase"
@@ -22,7 +22,7 @@
     {
       "id": "above20",
       "label": "BTC 20%+ over 20-day avg",
-      "value": "5.8%",
+      "value": "4.2%",
       "threshold": "20%",
       "on": false,
       "source": "Coinbase"
@@ -38,7 +38,7 @@
     {
       "id": "funding",
       "label": "Funding 15%+/yr, OI beating BTC",
-      "value": "3.3%, OI +2.4%",
+      "value": "3.1%, OI -3.4%",
       "threshold": "15%, OI > BTC",
       "on": false,
       "source": "OKX / Coinbase"
@@ -46,9 +46,9 @@
     {
       "id": "cbprem",
       "label": "Coinbase discount, BTC rising",
-      "value": "-0.10%, +6.3%",
+      "value": "-0.11%, +0.3%",
       "threshold": "-0.10%, +3%",
-      "on": true,
+      "on": false,
       "source": "Coinbase / OKX"
     },
     {
@@ -70,6 +70,6 @@
       "note": "not automated"
     }
   ],
-  "on_count": 1,
+  "on_count": 0,
   "auto_count": 6
 }
